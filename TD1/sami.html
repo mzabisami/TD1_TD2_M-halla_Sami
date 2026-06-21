@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serveur Sécurité - Monitoring</title>
+    <!-- PHASE 2 : liaison avec la feuille de style externe -->
+    <link rel="stylesheet" href="style.css">
+    <!-- PHASE 3 : liaison avec le fichier JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">SS</div>
+        <h1>Serveur Sécurité - Monitoring</h1>
+        <span class="phase-badge">Phase 3</span>
+    </header>
+
+    <main>
+        <section>
+            <h2>Alertes de sécurité</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Date</th>
+                        <th>Port</th>
+                        <th>Adresse IP source</th>
+                        <th>Type d'alerte</th>
+                        <th>Niveau de sévérité</th>
+                        <th>Action</th>
+                        <th>Suppression</th>
+                    </tr>
+                </thead>
+                <tbody id="table-alertes">
+                    <tr>
+                        <td>001</td>
+                        <td>03/05/2026</td>
+                        <td>443</td>
+                        <td>192.168.1.10</td>
+                        <td>Intrusion</td>
+                        <td>Élevée</td>
+                        <td>Bloquer</td>
+                        <td><button type="button" class="supprimer">Supprimer</button></td>
+                    </tr>
+                    <tr>
+                        <td>002</td>
+                        <td>03/05/2026</td>
+                        <td>22</td>
+                        <td>10.0.0.5</td>
+                        <td>Scan de port</td>
+                        <td>Moyenne</td>
+                        <td>Autoriser</td>
+                        <td><button type="button" class="supprimer">Supprimer</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Ajouter une alerte</h2>
+
+            <!-- PHASE 3 : le formulaire est traité dans script.js -->
+            <form id="form-alerte">
+                <div>
+                    <label for="port">Port :</label>
+                    <input type="number" id="port" name="port" min="1" max="65535" required>
+                </div>
+
+                <div>
+                    <label for="ip-source">Adresse IP source :</label>
+                    <input type="text" id="ip-source" name="ip-source" placeholder="192.168.1.10" required>
+                </div>
+
+                <div>
+                    <label for="type-alerte">Type d'alerte :</label>
+                    <select id="type-alerte" name="type-alerte">
+                        <option value="intrusion">Intrusion</option>
+                        <option value="scan-port">Scan de port</option>
+                        <option value="malware">Malware</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="severite">Sévérité :</label>
+                    <select id="severite" name="severite">
+                        <option value="faible">Faible</option>
+                        <option value="moyenne">Moyenne</option>
+                        <option value="elevee">Élevée</option>
+                    </select>
+                </div>
+
+                <fieldset>
+                    <legend>Action à effectuer</legend>
+
+                    <input type="radio" id="autoriser" name="action" value="autoriser" required>
+                    <label for="autoriser">Autoriser</label>
+
+                    <input type="radio" id="bloquer" name="action" value="bloquer">
+                    <label for="bloquer">Bloquer</label>
+                </fieldset>
+
+                <button type="submit">Ajouter</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Veille sécurité</h2>
+
+            <article>
+                <h3>Nouvelle faille détectée</h3>
+                <p>Une vulnérabilité critique a été identifiée sur certains serveurs web.</p>
+                <a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener noreferrer">Consulter les alertes du CERT-FR</a>
+            </article>
+
+            <article>
+                <h3>Mise à jour de sécurité</h3>
+                <p>Un correctif important est disponible pour les systèmes Linux.</p>
+                <a href="https://cyber.gouv.fr/" target="_blank" rel="noopener noreferrer">Consulter les recommandations de sécurité</a>
+            </article>
+        </section>
+    </main>
+</body>
+</html>

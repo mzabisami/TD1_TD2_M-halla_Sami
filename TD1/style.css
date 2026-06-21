@@ -1,0 +1,115 @@
+/* TD1 - PHASE 2 : mise en forme avec CSS */
+
+body {
+    margin: 0;
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #123b5d;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.logo {
+    margin-right: 15px;
+    padding: 10px;
+    border: 2px solid white;
+    font-weight: bold;
+}
+
+main {
+    width: 90%;
+    margin: 20px auto;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: white;
+}
+
+h2 {
+    margin-top: 0;
+    color: #123b5d;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px solid gray;
+    text-align: left;
+}
+
+th {
+    background-color: #27658f;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+form div label {
+    display: inline-block;
+    width: 160px;
+    font-weight: bold;
+}
+
+input[type="number"],
+input[type="text"],
+select {
+    width: 220px;
+    padding: 8px;
+    border: 1px solid gray;
+}
+
+fieldset {
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #27658f;
+    color: white;
+}
+
+article {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid gray;
+}
+
+article h3 {
+    margin-top: 0;
+    color: #123b5d;
+}
+
+/* TD1 - PHASE 3 : boutons ajoutés avec JavaScript */
+.phase-badge {
+    margin-left: auto;
+    padding: 7px;
+    border: 1px solid white;
+}
+
+.supprimer {
+    background-color: #b12b2b;
+}

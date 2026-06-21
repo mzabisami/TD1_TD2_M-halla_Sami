@@ -1,0 +1,15 @@
+Sources des images du catalogue
+
+clavier.jpg
+https://images.unsplash.com/photo-1595225476474-87563907a212
+
+souris.jpg
+https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7
+
+ecran.jpg
+https://images.unsplash.com/photo-1527443224154-c4a3942d3acf
+
+produit.jpg
+https://images.unsplash.com/photo-1496181133206-80ce9b88a853
+
+Licence : https://unsplash.com/license
